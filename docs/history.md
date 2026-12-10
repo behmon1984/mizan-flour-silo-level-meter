@@ -20,7 +20,9 @@ Browsing that manufacturer's catalogue, I found one sensor type that could work:
 electromechanical level sensor, a weight on a cable. The imported unit was far too
 expensive once installation and the lack of local service were added. A domestic maker
 built a similar gauge for liquid tanks (it could even find the interface between two
-liquids from the change in the weight's speed).
+liquids from the change in the weight's speed). I borrowed one of their units, without drawings or
+documents, tested it and gave it back. The Mizan mechanics, electronics and PLC program
+in this repository are my own design.
 
 ## One point is not enough
 
