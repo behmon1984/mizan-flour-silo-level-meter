@@ -18,6 +18,8 @@ across). It worked, but a single point was not enough there: filling leaves a co
 emptying leaves a funnel, so one reading can miss hundreds of tonnes. That work moved on
 to full-surface scanning: see the
 [grain silo laser scanner](https://github.com/behmon1984/grain-silo-laser-scanner).
+The story, including why one point can be more than 700 tonnes off, is in
+[`docs/history.md`](docs/history.md).
 
 Flour storage silos in flour mills were a better fit. They are concrete, often more than
 20 metres tall, and full of flour dust. Dust blinds optical and laser sensors; the height
